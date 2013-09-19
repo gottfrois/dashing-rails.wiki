@@ -7,6 +7,7 @@ c) I like being able to assign vhosts on the fly and have everything run under p
 By default Passenger likes to kill off threads to save on resources. And when if kills off the thread that the Rufus scheduler is running under then Dashing dies. So I had to add the following to my httpd.conf to make it function properly:
 
 RailsAppSpawnerIdleTime 0
+
 PassengerMinInstances 1
 
 This basically prevents Passenger from killing the scheduler thread. So far, so good. I can pull up the dashboard on multiple browsers simultaneously and she doesn't die now after a few minutes. 

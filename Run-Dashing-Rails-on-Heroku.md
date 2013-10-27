@@ -1,5 +1,3 @@
-## Run Dashing-Rails on Heroku
-
 Setting Dashing-rails on Heroku is pretty simple:
 
 1. Create a new app:

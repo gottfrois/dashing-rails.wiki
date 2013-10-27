@@ -1,5 +1,7 @@
 # Looking for more awesome widgets?
 
+Note: This widgets are only compatible with Dashing-Rails >= 2.0.0
+
 Here is a list of compatible widgets you can use right out of the box with [Dashing-Rails](https://github.com/gottfrois/dashing-rails):
 
 * [Hotness](https://github.com/gottfrois/dashing-hotness) - Dashing widget that changes the widget's color depending on the value displayed by [DashboardDude](http://dashboarddude.com/)

@@ -19,3 +19,4 @@ And then follow the widget's creator instructions.
 ## How to
 
 * [How to add Dashing-Rails to Apache Passenger](https://github.com/gottfrois/dashing-rails/wiki/Dashing-Rails-under-Apache-Passenger)
+* [How to run Dashing-Rails on Heroku](https://github.com/gottfrois/dashing-rails/wiki/Run-Dashing-Rails-on-Heroku)

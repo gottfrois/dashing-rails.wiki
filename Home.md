@@ -10,11 +10,9 @@ Note: These widgets are only compatible with `Dashing-Rails >= 2.0.0`
 
 ### Want more?
 
-Make sure to check the [complete custom widgets list](https://github.com/Shopify/dashing/wiki/Additional-Widgets) made by the community. Those widgets are still compatible with [Dashing-Rails](https://github.com/gottfrois/dashing-rails) but you'll have to include them manually to your dashing application using:
+Make sure to check the [complete custom widgets list](https://github.com/Shopify/dashing/wiki/Additional-Widgets) made by the community. Those widgets are still compatible with [Dashing-Rails](https://github.com/gottfrois/dashing-rails) but you'll have to include them manually to your dashing application.
 
-    rails g dashing:widget widget_name
-    
-And then follow the widget's creator instructions.
+See [How to create a new Widget on Dashing-Rails](https://github.com/gottfrois/dashing-rails/wiki/Create-a-new-Widget) for more details.
 
 ## How to
 

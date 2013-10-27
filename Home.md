@@ -21,3 +21,4 @@ And then follow the widget's creator instructions.
 * [How to add Dashing-Rails to Apache Passenger](https://github.com/gottfrois/dashing-rails/wiki/Dashing-Rails-under-Apache-Passenger)
 * [How to run Dashing-Rails on Heroku](https://github.com/gottfrois/dashing-rails/wiki/Run-Dashing-Rails-on-Heroku)
 * [How to create a new Job on Dashing-Rails](https://github.com/gottfrois/dashing-rails/wiki/Create-a-new-Job)
+* [How to create a new Widget on Dashing-Rails](https://github.com/gottfrois/dashing-rails/wiki/Create-a-new-Widget)

@@ -6,6 +6,7 @@ Here is a list of fully compatible widgets with Dashing-Rails:
 
 * [Hotness](https://github.com/gottfrois/dashing-hotness) - Dashing widget that changes the widget's color depending on the value displayed by [DashboardDude](http://dashboarddude.com/) adapted by [gottfrois](https://github.com/gottfrois)
 * [Semaphore](https://github.com/gottfrois/dashing-semaphore) - Dashing widget that display build status of project on Semaphore CI by [rastasheep](https://github.com/rastasheep) adapted by [gottfrois](https://github.com/gottfrois)
+* [Newrelic](https://github.com/gottfrois/dashing-newrelic) - Dashing-Rails widget that display Newrelic metrics by [Tair Assimov](https://github.com/assimovt) adapted by [gottfrois](https://github.com/gottfrois)
 
 Note: These widgets are only compatible with `Dashing-Rails >= 2.0.0`
 

@@ -46,12 +46,16 @@ Setting Dashing-rails on Heroku is pretty simple:
 
         config.assets.js_compressor = :yui
 
-8. Commit and Push to heroku:
+9. Locally compile assets using:
+
+        RAILS_ENV=production bundle exec rake assets:precompile
+
+9. Commit and Push to heroku:
 
         git commit -m "configure dashing to work on heroku"
         git push heroku master
   
-9. That's it! Visit [http://your_app.herokuapp.com/dashing/dashboards](http://dashing-rails-demo.herokuapp.com/dashing/dashboards)
+10. That's it! Visit [http://your_app.herokuapp.com/dashing/dashboards](http://dashing-rails-demo.herokuapp.com/dashing/dashboards)
     
 You can checkout the following application on [Github](https://github.com/gottfrois/dashing-rails-demo) running on [Heroku](http://dashing-rails-demo.herokuapp.com/dashing/dashboards)
     

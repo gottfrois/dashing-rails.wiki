@@ -12,9 +12,11 @@ Setting Dashing-rails on Heroku is pretty simple:
 
         heroku addons:add heroku-postgresql:dev
     
-4. Add `puma` to your `Gemfile`:
+4. Add the following gems to your `Gemfile`:
 
         gem 'puma'
+        gem 'rails_12factor', group: :production
+        gem 'pg',             group: :production
     
 5. Create a new `Procfile` for you application:
 
@@ -25,13 +27,26 @@ Setting Dashing-rails on Heroku is pretty simple:
         config.redis_host     = URI.parse(ENV["REDISTOGO_URL"]).host
         config.redis_port     = URI.parse(ENV["REDISTOGO_URL"]).port
         config.redis_password = URI.parse(ENV["REDISTOGO_URL"]).password
+
+7. Create the file `config/initializers/database_connection.rb` and add the following lines:
+
+        Rails.application.config.after_initialize do
+          ActiveRecord::Base.connection_pool.disconnect!
+
+          ActiveSupport.on_load(:active_record) do
+            config = Rails.application.config.database_configuration[Rails.env]
+            config['reaping_frequency'] = ENV['DB_REAP_FREQ'] || 10 # seconds
+            config['pool']              = ENV['DB_POOL']      || 5
+            ActiveRecord::Base.establish_connection(config)
+          end
+        end
     
-7. Commit and Push to heroku:
+8. Commit and Push to heroku:
 
         git commit -m "configure dashing to work on heroku"
         git push heroku master
   
-8. That's it! Visit [http://your_app.herokuapp.com/dashing/dashboards](http://dashing-rails-demo.herokuapp.com/dashing/dashboards)
+9. That's it! Visit [http://your_app.herokuapp.com/dashing/dashboards](http://dashing-rails-demo.herokuapp.com/dashing/dashboards)
     
 You can checkout the following application on [Github](https://github.com/gottfrois/dashing-rails-demo) running on [Heroku](http://dashing-rails-demo.herokuapp.com/dashing/dashboards)
     

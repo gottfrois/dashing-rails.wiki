@@ -15,6 +15,7 @@ Setting Dashing-rails on Heroku is pretty simple:
 4. Add the following gems to your `Gemfile`:
 
         gem 'puma'
+        gem 'yui-compressor'
         gem 'rails_12factor', group: :production
         gem 'pg',             group: :production
     
@@ -40,7 +41,11 @@ Setting Dashing-rails on Heroku is pretty simple:
             ActiveRecord::Base.establish_connection(config)
           end
         end
-    
+
+8. Edit `config/environments/production.rb` with the following (default js compression cause widget's name issues):
+
+        config.assets.js_compressor = :yui
+
 8. Commit and Push to heroku:
 
         git commit -m "configure dashing to work on heroku"

@@ -20,7 +20,7 @@ Setting Dashing-rails on Heroku is pretty simple:
 
         web: bundle exec puma -p $PORT -e $RACK_ENV -t 0:5
 
-6. Tell Dashing-rails how to you the Heroku's redis connection by setting redis credentials in `config/initializers/dashing.rb`:
+6. Tell Dashing-rails how to use the Heroku's redis connection by setting redis credentials in `config/initializers/dashing.rb`:
 
         config.redis_host     = URI.parse(ENV["REDISTOGO_URL"]).host
         config.redis_port     = URI.parse(ENV["REDISTOGO_URL"]).port

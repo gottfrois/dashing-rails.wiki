@@ -15,7 +15,6 @@ Setting Dashing-rails on Heroku is pretty simple:
 4. Add the following gems to your `Gemfile`:
 
         gem 'puma'
-        gem 'yui-compressor'
         gem 'rails_12factor', group: :production
         gem 'pg',             group: :production
     
@@ -42,9 +41,9 @@ Setting Dashing-rails on Heroku is pretty simple:
           end
         end
 
-8. Edit `config/environments/production.rb` with the following (default js compression cause widget's name issues):
+8. Edit `config/environments/production.rb` with the following (default js compression cause widget's name issues due to mangling js functions and variables):
 
-        config.assets.js_compressor = :yui
+        config.assets.js_compressor = Uglifier.new(mangle: false)
 
 9. Locally compile assets using:
 

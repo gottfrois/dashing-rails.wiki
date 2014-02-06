@@ -9,4 +9,4 @@ It usually means that your app is exhausting the connection pool of the DB. Ther
     pool: 5
     reaping_frequency: 10
 
-Manta in the pool low, as it set how many connection per process your app does. reaping_frequency is new in Rails 4, by default is set to nil. It try to close dead connection each N seconds.
+Maintain the pool low, as it set how many connection per process your app does. reaping_frequency is new in Rails 4, by default is set to nil. It try to close dead connection each N seconds.

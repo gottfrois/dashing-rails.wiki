@@ -1,4 +1,4 @@
-## PG::ConnectionBad: PQsocket() can't get socket descriptor:
+### PG::ConnectionBad: PQsocket() can't get socket descriptor:
 
 If after a while running Dashing you get errors like:
 

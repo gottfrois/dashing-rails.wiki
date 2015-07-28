@@ -18,7 +18,7 @@ This basically prevents Passenger from killing the scheduler thread. So far, so 
 
 I don't have a service that's going to be hit by a large number of users. So buyer beware. This works for me but it may or may not work for you.
 
-Solution above doesn't work for me:
+7/28/15 - Solution above doesn't work for me:
 RHEL 6.5 64bit,
 Server Version: Apache/2.2.15 (Unix) DAV/2  Phusion_Passenger/5.0.14
 

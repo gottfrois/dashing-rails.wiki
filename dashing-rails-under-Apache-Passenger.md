@@ -17,3 +17,10 @@ PassengerMinInstances 1
 This basically prevents Passenger from killing the scheduler thread. So far, so good. I can pull up the dashboard on multiple browsers simultaneously and it doesn't die now after a few minutes. 
 
 I don't have a service that's going to be hit by a large number of users. So buyer beware. This works for me but it may or may not work for you.
+
+Doesn't work for me:
+RHEL 6.5 64bit,
+Server Version: Apache/2.2.15 (Unix) DAV/2  Phusion_Passenger/5.0.14
+
+I had to use this option to make rufus scheduler works:
+PassengerSpawnMethod direct
